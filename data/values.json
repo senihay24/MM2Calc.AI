@@ -1,9 +1,9 @@
 {
  "source": "MM2Values.com",
  "sourceUrl": "https://mm2values.com/",
- "siteUpdated": "12/15/2026 02:04:49pm EST",
- "lastFullSync": "2026-12-16T22:38:10+00:00",
- "lastChecked": "2026-12-17T19:44:29+00:00",
+ "siteUpdated": "12/17/2026 03:43:44pm EST",
+ "lastFullSync": "2026-12-18T00:33:48+00:00",
+ "lastChecked": "2026-12-18T00:33:48+00:00",
  "itemCount": 569,
  "categories": [
   "Ancient",
@@ -38,9 +38,9 @@
    "name": "Gingerscope",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 16500,
-   "valueText": "16,500",
-   "range": "16250-16500",
+   "value": 16250,
+   "valueText": "16,250",
+   "range": "16000-16250",
    "demand": 5,
    "rarity": null,
    "stability": "Underpaid For",
@@ -52,9 +52,9 @@
    "name": "Travelers Axe",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 6700,
-   "valueText": "6,700",
-   "range": "6500-6700",
+   "value": 6600,
+   "valueText": "6,600",
+   "range": "6400-6600",
    "demand": 5,
    "rarity": null,
    "stability": "Underpaid For",
@@ -66,8 +66,8 @@
    "name": "Celestial",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 1925,
-   "valueText": "1,925",
+   "value": 1950,
+   "valueText": "1,950",
    "range": "N/A",
    "demand": 5.5,
    "rarity": null,
@@ -1536,9 +1536,9 @@
    "name": "Chroma Sunset",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 6000,
-   "valueText": "6,000",
-   "range": "6000-6250",
+   "value": 6100,
+   "valueText": "6,100",
+   "range": "6100-6300",
    "demand": 6,
    "rarity": null,
    "stability": "Doing Well",
@@ -1672,20 +1672,6 @@
    "image": "data/img/img-csweet.png"
   },
   {
-   "id": "chroma-chroma-embersickle",
-   "name": "Chroma Embersickle",
-   "category": "Chroma",
-   "tier": "TIER 3",
-   "value": 1425,
-   "valueText": "1,425",
-   "range": "1375-1425",
-   "demand": 5,
-   "rarity": null,
-   "stability": "Underpaid For",
-   "sourceImage": "https://mm2values.com/img/Chroma_Embersickle.png",
-   "image": "data/img/img-chroma-embersickle.png"
-  },
-  {
    "id": "chroma-chroma-icecream",
    "name": "Chroma Icecream",
    "category": "Chroma",
@@ -1700,13 +1686,27 @@
    "image": "data/img/img-c-icecream.png"
   },
   {
+   "id": "chroma-chroma-embersickle",
+   "name": "Chroma Embersickle",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 1375,
+   "valueText": "1,375",
+   "range": "1325-1375",
+   "demand": 5,
+   "rarity": null,
+   "stability": "Underpaid For",
+   "sourceImage": "https://mm2values.com/img/Chroma_Embersickle.png",
+   "image": "data/img/img-chroma-embersickle.png"
+  },
+  {
    "id": "chroma-chroma-immortal",
    "name": "Chroma Immortal",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 1225,
-   "valueText": "1,225",
-   "range": "1225-1250",
+   "value": 1250,
+   "valueText": "1,250",
+   "range": "1250-1275",
    "demand": 6,
    "rarity": null,
    "stability": "Improving",
@@ -1718,9 +1718,9 @@
    "name": "Chroma Mortal",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 1200,
-   "valueText": "1,200",
-   "range": "1200-1225",
+   "value": 1225,
+   "valueText": "1,225",
+   "range": "1225-1250",
    "demand": 6,
    "rarity": null,
    "stability": "Improving",
@@ -2026,9 +2026,9 @@
    "name": "Travelers Gun",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 4300,
-   "valueText": "4,300",
-   "range": "4100-4300",
+   "value": 4200,
+   "valueText": "4,200",
+   "range": "4100-4200",
    "demand": 5,
    "rarity": null,
    "stability": "Underpaid For",
@@ -2040,8 +2040,8 @@
    "name": "Evergun",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 3400,
-   "valueText": "3,400",
+   "value": 3450,
+   "valueText": "3,450",
    "range": "N/A",
    "demand": 5.5,
    "rarity": null,
@@ -2054,8 +2054,8 @@
    "name": "Evergreen",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 2800,
-   "valueText": "2,800",
+   "value": 2850,
+   "valueText": "2,850",
    "range": "N/A",
    "demand": 5.5,
    "rarity": null,
@@ -2068,8 +2068,8 @@
    "name": "Constellation",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 2450,
-   "valueText": "2,450",
+   "value": 2500,
+   "valueText": "2,500",
    "range": "N/A",
    "demand": 5,
    "rarity": null,
@@ -2124,8 +2124,8 @@
    "name": "Vampires Gun",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 1625,
-   "valueText": "1,625",
+   "value": 1600,
+   "valueText": "1,600",
    "range": "N/A",
    "demand": 6,
    "rarity": null,
@@ -2460,8 +2460,8 @@
    "name": "Snow Dagger",
    "category": "Godly",
    "tier": "TIER 4",
-   "value": 200,
-   "valueText": "200",
+   "value": 205,
+   "valueText": "205",
    "range": "N/A",
    "demand": 3,
    "rarity": null,
@@ -2474,8 +2474,8 @@
    "name": "Treat",
    "category": "Godly",
    "tier": "TIER 4",
-   "value": 200,
-   "valueText": "200",
+   "value": 205,
+   "valueText": "205",
    "range": "N/A",
    "demand": 3,
    "rarity": null,
@@ -2488,8 +2488,8 @@
    "name": "Sweet",
    "category": "Godly",
    "tier": "TIER 4",
-   "value": 195,
-   "valueText": "195",
+   "value": 200,
+   "valueText": "200",
    "range": "N/A",
    "demand": 3,
    "rarity": null,
@@ -2572,8 +2572,8 @@
    "name": "Icecream",
    "category": "Godly",
    "tier": "TIER 4",
-   "value": 125,
-   "valueText": "125",
+   "value": 120,
+   "valueText": "120",
    "range": "N/A",
    "demand": 2,
    "rarity": null,
@@ -7987,6 +7987,108 @@
   }
  ],
  "changeLog": [
+  {
+   "date": "2026-12-18T00:33:48+00:00",
+   "siteUpdated": "12/17/2026 03:43:44pm EST",
+   "changes": [
+    {
+     "id": "ancient-gingerscope",
+     "name": "Gingerscope",
+     "from": 16500,
+     "to": 16250
+    },
+    {
+     "id": "ancient-travelers-axe",
+     "name": "Travelers Axe",
+     "from": 6700,
+     "to": 6600
+    },
+    {
+     "id": "ancient-celestial",
+     "name": "Celestial",
+     "from": 1925,
+     "to": 1950
+    },
+    {
+     "id": "chroma-chroma-sunset",
+     "name": "Chroma Sunset",
+     "from": 6000,
+     "to": 6100
+    },
+    {
+     "id": "chroma-chroma-embersickle",
+     "name": "Chroma Embersickle",
+     "from": 1425,
+     "to": 1375
+    },
+    {
+     "id": "chroma-chroma-immortal",
+     "name": "Chroma Immortal",
+     "from": 1225,
+     "to": 1250
+    },
+    {
+     "id": "chroma-chroma-mortal",
+     "name": "Chroma Mortal",
+     "from": 1200,
+     "to": 1225
+    },
+    {
+     "id": "godly-travelers-gun",
+     "name": "Travelers Gun",
+     "from": 4300,
+     "to": 4200
+    },
+    {
+     "id": "godly-evergun",
+     "name": "Evergun",
+     "from": 3400,
+     "to": 3450
+    },
+    {
+     "id": "godly-evergreen",
+     "name": "Evergreen",
+     "from": 2800,
+     "to": 2850
+    },
+    {
+     "id": "godly-constellation",
+     "name": "Constellation",
+     "from": 2450,
+     "to": 2500
+    },
+    {
+     "id": "godly-vampires-gun",
+     "name": "Vampires Gun",
+     "from": 1625,
+     "to": 1600
+    },
+    {
+     "id": "godly-snow-dagger",
+     "name": "Snow Dagger",
+     "from": 200,
+     "to": 205
+    },
+    {
+     "id": "godly-treat",
+     "name": "Treat",
+     "from": 200,
+     "to": 205
+    },
+    {
+     "id": "godly-sweet",
+     "name": "Sweet",
+     "from": 195,
+     "to": 200
+    },
+    {
+     "id": "godly-icecream",
+     "name": "Icecream",
+     "from": 125,
+     "to": 120
+    }
+   ]
+  },
   {
    "date": "2026-12-15T19:36:52+00:00",
    "siteUpdated": "12/15/2026 02:04:49pm EST",
