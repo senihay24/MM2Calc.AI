@@ -2,9 +2,9 @@
  "source": "MM2Values.com",
  "sourceUrl": "https://mm2values.com/",
  "siteUpdated": "12/17/2026 03:43:44pm EST",
- "lastFullSync": "2026-12-18T00:33:48+00:00",
- "lastChecked": "2026-12-18T21:58:09+00:00",
- "itemCount": 569,
+ "lastFullSync": "2026-12-19T05:10:08+00:00",
+ "lastChecked": "2026-12-19T05:10:08+00:00",
+ "itemCount": 581,
  "categories": [
   "Ancient",
   "Unique",
@@ -242,6 +242,20 @@
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/IcewingknifeUp.png",
    "image": "data/img/img-icewingknifeup.png"
+  },
+  {
+   "id": "ancient-peppermint-hammer",
+   "name": "Peppermint Hammer",
+   "category": "Ancient",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
   },
   {
    "id": "unique-corrupt",
@@ -2020,6 +2034,90 @@
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/Chroma_Boneblade.png",
    "image": "data/img/img-chroma-boneblade.png"
+  },
+  {
+   "id": "chroma-chroma-peppermint-hammer",
+   "name": "Chroma Peppermint Hammer",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "chroma-chroma-icing",
+   "name": "Chroma Icing",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "chroma-chroma-frosting",
+   "name": "Chroma Frosting",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "chroma-chroma-lollipop",
+   "name": "Chroma Lollipop",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "chroma-chroma-gingerspray",
+   "name": "Chroma GingerSpray",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "chroma-chroma-cookie-gun",
+   "name": "Chroma Cookie Gun",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
   },
   {
    "id": "godly-travelers-gun",
@@ -3812,6 +3910,76 @@
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/yellowseer.png",
    "image": "data/img/img-yellowseer.png"
+  },
+  {
+   "id": "godly-gingerspray",
+   "name": "GingerSpray",
+   "category": "Godly",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "godly-cookie-gun",
+   "name": "Cookie Gun",
+   "category": "Godly",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "godly-lollipop",
+   "name": "Lollipop",
+   "category": "Godly",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "godly-frosting",
+   "name": "Frosting",
+   "category": "Godly",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "godly-icing",
+   "name": "Icing",
+   "category": "Godly",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
   },
   {
    "id": "legend-latte-gun",
@@ -7987,6 +8155,96 @@
   }
  ],
  "changeLog": [
+  {
+   "date": "2026-12-19T05:10:08+00:00",
+   "siteUpdated": "12/17/2026 03:43:44pm EST",
+   "changes": [
+    {
+     "id": "ancient-peppermint-hammer",
+     "name": "Peppermint Hammer",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "chroma-chroma-peppermint-hammer",
+     "name": "Chroma Peppermint Hammer",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "chroma-chroma-icing",
+     "name": "Chroma Icing",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "chroma-chroma-frosting",
+     "name": "Chroma Frosting",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "chroma-chroma-lollipop",
+     "name": "Chroma Lollipop",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "chroma-chroma-gingerspray",
+     "name": "Chroma GingerSpray",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "chroma-chroma-cookie-gun",
+     "name": "Chroma Cookie Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "godly-gingerspray",
+     "name": "GingerSpray",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "godly-cookie-gun",
+     "name": "Cookie Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "godly-lollipop",
+     "name": "Lollipop",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "godly-frosting",
+     "name": "Frosting",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "godly-icing",
+     "name": "Icing",
+     "from": null,
+     "to": 0,
+     "new": true
+    }
+   ]
+  },
   {
    "date": "2026-12-18T00:33:48+00:00",
    "siteUpdated": "12/17/2026 03:43:44pm EST",
