@@ -1,9 +1,9 @@
 {
  "source": "MM2Values.com",
  "sourceUrl": "https://mm2values.com/",
- "siteUpdated": "12/26/2026 03:47:38am EST",
- "lastFullSync": "2026-12-27T19:45:37+00:00",
- "lastChecked": "2026-12-28T11:27:30+00:00",
+ "siteUpdated": "12/28/2026 01:52:43pm EST",
+ "lastFullSync": "2026-12-28T22:27:34+00:00",
+ "lastChecked": "2026-12-28T22:27:34+00:00",
  "itemCount": 581,
  "categories": [
   "Ancient",
@@ -52,12 +52,12 @@
    "name": "Travelers Axe",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 6600,
-   "valueText": "6,600",
-   "range": "N/A",
+   "value": 6500,
+   "valueText": "6,500",
+   "range": "6400-6500",
    "demand": 5,
    "rarity": null,
-   "stability": "Stable",
+   "stability": "Receding",
    "sourceImage": "https://mm2values.com/img/TravellersAxe.png",
    "image": "data/img/img-travellersaxe.png"
   },
@@ -66,8 +66,8 @@
    "name": "Celestial",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 2025,
-   "valueText": "2,025",
+   "value": 2000,
+   "valueText": "2,000",
    "range": "N/A",
    "demand": 5,
    "rarity": null,
@@ -94,26 +94,26 @@
    "name": "Peppermint Hammer",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 975,
-   "valueText": "975",
-   "range": "950-1000",
+   "value": 725,
+   "valueText": "725",
+   "range": "700-750",
    "demand": 5,
    "rarity": null,
    "stability": "Fluctuating",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "sourceImage": "https://mm2values.com/img/PepHam.png",
+   "image": "data/img/img-pepham.png"
   },
   {
    "id": "ancient-emberbow",
    "name": "Emberbow",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 600,
-   "valueText": "600",
-   "range": "600-625",
-   "demand": 5.5,
+   "value": 550,
+   "valueText": "550",
+   "range": "N/A",
+   "demand": 5,
    "rarity": null,
-   "stability": "Doing Well",
+   "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/Emberbow.png",
    "image": "data/img/img-emberbow.png"
   },
@@ -122,12 +122,12 @@
    "name": "Emberscythe",
    "category": "Ancient",
    "tier": "TIER 5",
-   "value": 600,
-   "valueText": "600",
-   "range": "600-625",
-   "demand": 5.5,
+   "value": 550,
+   "valueText": "550",
+   "range": "N/A",
+   "demand": 5,
    "rarity": null,
-   "stability": "Doing Well",
+   "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/Emberscythe.png",
    "image": "data/img/img-emberscythe.png"
   },
@@ -1438,8 +1438,8 @@
    "name": "Chroma Bauble",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 30500,
-   "valueText": "30,500",
+   "value": 31500,
+   "valueText": "31,500",
    "range": "N/A",
    "demand": 7,
    "rarity": null,
@@ -1452,8 +1452,8 @@
    "name": "Chroma Constellation",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 27500,
-   "valueText": "27,500",
+   "value": 28000,
+   "valueText": "28,000",
    "range": "N/A",
    "demand": 6,
    "rarity": null,
@@ -1539,7 +1539,7 @@
    "value": 7000,
    "valueText": "7,000",
    "range": "N/A",
-   "demand": 6,
+   "demand": 5,
    "rarity": null,
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/Chroma_Emberscythe.png",
@@ -1553,7 +1553,7 @@
    "value": 6400,
    "valueText": "6,400",
    "range": "N/A",
-   "demand": 6,
+   "demand": 5,
    "rarity": null,
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/ChromaSunsetKnife.png",
@@ -1564,28 +1564,14 @@
    "name": "Chroma Peppermint Hammer",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 6250,
-   "valueText": "6,250",
-   "range": "6250-6300",
+   "value": 5500,
+   "valueText": "5,500",
+   "range": "5250-5750",
    "demand": 6.5,
    "rarity": null,
-   "stability": "Doing Well",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
-  },
-  {
-   "id": "chroma-chroma-gingerspray",
-   "name": "Chroma GingerSpray",
-   "category": "Chroma",
-   "tier": "TIER 3",
-   "value": 6250,
-   "valueText": "6,250",
-   "range": "6250-6300",
-   "demand": 6,
-   "rarity": null,
-   "stability": "Doing Well",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "stability": "Fluctuating",
+   "sourceImage": "https://mm2values.com/img/CPepHam.png",
+   "image": "data/img/img-cpepham.png"
   },
   {
    "id": "chroma-chroma-blizzard",
@@ -1609,11 +1595,25 @@
    "value": 5250,
    "valueText": "5,250",
    "range": "N/A",
-   "demand": 6,
+   "demand": 5,
    "rarity": null,
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/Chroma_Emberbow.png",
    "image": "data/img/img-chroma-emberbow.png"
+  },
+  {
+   "id": "chroma-chroma-gingerspray",
+   "name": "Chroma GingerSpray",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 4250,
+   "valueText": "4,250",
+   "range": "4000-4500",
+   "demand": 6,
+   "rarity": null,
+   "stability": "Fluctuating",
+   "sourceImage": "https://mm2values.com/img/cGingspray.png",
+   "image": "data/img/img-cgingspray.png"
   },
   {
    "id": "chroma-chroma-snowstorm",
@@ -1648,14 +1648,14 @@
    "name": "Chroma Cookie Gun",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 3000,
-   "valueText": "3,000",
-   "range": "2900-3100",
+   "value": 2750,
+   "valueText": "2,750",
+   "range": "2650-2850",
    "demand": 6,
    "rarity": null,
-   "stability": "Doing Well",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "stability": "Fluctuating",
+   "sourceImage": "https://mm2values.com/img/ccookiegun.png",
+   "image": "data/img/img-ccookiegun.png"
   },
   {
    "id": "chroma-chroma-snow-dagger",
@@ -1672,32 +1672,32 @@
    "image": "data/img/img-chroma-snow-dagger.png"
   },
   {
-   "id": "chroma-chroma-lollipop",
-   "name": "Chroma Lollipop",
-   "category": "Chroma",
-   "tier": "TIER 3",
-   "value": 2200,
-   "valueText": "2,200",
-   "range": "2200-2300",
-   "demand": 6,
-   "rarity": null,
-   "stability": "Doing Well",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
-  },
-  {
    "id": "chroma-chroma-watergun",
    "name": "Chroma WaterGun",
    "category": "Chroma",
    "tier": "TIER 3",
-   "value": 2150,
-   "valueText": "2,150",
-   "range": "2100-2150",
+   "value": 2100,
+   "valueText": "2,100",
+   "range": "2050-2100",
    "demand": 4,
    "rarity": null,
    "stability": "Underpaid For",
    "sourceImage": "https://mm2values.com/img/Chroma_Watergun.png",
    "image": "data/img/img-chroma-watergun.png"
+  },
+  {
+   "id": "chroma-chroma-lollipop",
+   "name": "Chroma Lollipop",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 2000,
+   "valueText": "2,000",
+   "range": "1950-2050",
+   "demand": 6,
+   "rarity": null,
+   "stability": "Fluctuating",
+   "sourceImage": "https://mm2values.com/img/CLollipop.png",
+   "image": "data/img/img-clollipop.png"
   },
   {
    "id": "chroma-chroma-ornament",
@@ -1770,34 +1770,6 @@
    "image": "data/img/img-chroma-embersickle.png"
   },
   {
-   "id": "chroma-chroma-icing",
-   "name": "Chroma Icing",
-   "category": "Chroma",
-   "tier": "TIER 3",
-   "value": 1300,
-   "valueText": "1,300",
-   "range": "1300-1375",
-   "demand": 6,
-   "rarity": null,
-   "stability": "Doing Well",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
-  },
-  {
-   "id": "chroma-chroma-frosting",
-   "name": "Chroma Frosting",
-   "category": "Chroma",
-   "tier": "TIER 3",
-   "value": 1300,
-   "valueText": "1,300",
-   "range": "1300-1375",
-   "demand": 6,
-   "rarity": null,
-   "stability": "Doing Well",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
-  },
-  {
    "id": "chroma-chroma-immortal",
    "name": "Chroma Immortal",
    "category": "Chroma",
@@ -1824,6 +1796,34 @@
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/chromamortal.png",
    "image": "data/img/img-chromamortal.png"
+  },
+  {
+   "id": "chroma-chroma-icing",
+   "name": "Chroma Icing",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 1050,
+   "valueText": "1,050",
+   "range": "1050-1075",
+   "demand": 6,
+   "rarity": null,
+   "stability": "Doing Well",
+   "sourceImage": "https://mm2values.com/img/cicing.png",
+   "image": "data/img/img-cicing.png"
+  },
+  {
+   "id": "chroma-chroma-frosting",
+   "name": "Chroma Frosting",
+   "category": "Chroma",
+   "tier": "TIER 3",
+   "value": 1050,
+   "valueText": "1,050",
+   "range": "1050-1075",
+   "demand": 6,
+   "rarity": null,
+   "stability": "Doing Well",
+   "sourceImage": "https://mm2values.com/img/cfrosting.png",
+   "image": "data/img/img-cfrosting.png"
   },
   {
    "id": "chroma-chroma-sands",
@@ -2124,8 +2124,8 @@
    "name": "Travelers Gun",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 4250,
-   "valueText": "4,250",
+   "value": 4200,
+   "valueText": "4,200",
    "range": "N/A",
    "demand": 5,
    "rarity": null,
@@ -2138,12 +2138,12 @@
    "name": "Evergun",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 3625,
-   "valueText": "3,625",
-   "range": "N/A",
+   "value": 3525,
+   "valueText": "3,525",
+   "range": "3475-3525",
    "demand": 5,
    "rarity": null,
-   "stability": "Stable",
+   "stability": "Receding",
    "sourceImage": "https://mm2values.com/img/Evergun.png",
    "image": "data/img/img-evergun.png"
   },
@@ -2152,12 +2152,12 @@
    "name": "Evergreen",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 3025,
-   "valueText": "3,025",
-   "range": "N/A",
+   "value": 2925,
+   "valueText": "2,925",
+   "range": "2875-2925",
    "demand": 5,
    "rarity": null,
-   "stability": "Stable",
+   "stability": "Receding",
    "sourceImage": "https://mm2values.com/img/Evergreen.png",
    "image": "data/img/img-evergreen.png"
   },
@@ -2288,20 +2288,6 @@
    "image": "data/img/img-sakura.png"
   },
   {
-   "id": "godly-gingerspray",
-   "name": "GingerSpray",
-   "category": "Godly",
-   "tier": "TIER 5",
-   "value": 975,
-   "valueText": "975",
-   "range": "950-1000",
-   "demand": 5.5,
-   "rarity": null,
-   "stability": "Fluctuating",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
-  },
-  {
    "id": "godly-snowcannon",
    "name": "Snowcannon",
    "category": "Godly",
@@ -2356,6 +2342,20 @@
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/SunsetKnife.png",
    "image": "data/img/img-sunsetknife.png"
+  },
+  {
+   "id": "godly-gingerspray",
+   "name": "GingerSpray",
+   "category": "Godly",
+   "tier": "TIER 5",
+   "value": 575,
+   "valueText": "575",
+   "range": "550-600",
+   "demand": 5,
+   "rarity": null,
+   "stability": "Fluctuating",
+   "sourceImage": "https://mm2values.com/img/Gingerspray.png",
+   "image": "data/img/img-gingerspray.png"
   },
   {
    "id": "godly-soul",
@@ -2488,14 +2488,14 @@
    "name": "Cookie Gun",
    "category": "Godly",
    "tier": "TIER 5",
-   "value": 300,
-   "valueText": "300",
-   "range": "290-310",
+   "value": 290,
+   "valueText": "290",
+   "range": "280-300",
    "demand": 3,
    "rarity": null,
    "stability": "Fluctuating",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "sourceImage": "https://mm2values.com/img/cookiegun.png",
+   "image": "data/img/img-cookiegun.png"
   },
   {
    "id": "godly-blizzard",
@@ -2578,8 +2578,8 @@
    "demand": 3,
    "rarity": null,
    "stability": "Fluctuating",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "sourceImage": "https://mm2values.com/img/Lollipop.png",
+   "image": "data/img/img-lollipop.png"
   },
   {
    "id": "godly-waves",
@@ -2648,8 +2648,8 @@
    "demand": 4,
    "rarity": null,
    "stability": "Fluctuating",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "sourceImage": "https://mm2values.com/img/icing.png",
+   "image": "data/img/img-icing.png"
   },
   {
    "id": "godly-frosting",
@@ -2662,8 +2662,8 @@
    "demand": 4,
    "rarity": null,
    "stability": "Fluctuating",
-   "sourceImage": "https://mm2values.com/img/coming.png",
-   "image": "data/img/img-coming.png"
+   "sourceImage": "https://mm2values.com/img/frsoting.png",
+   "image": "data/img/img-frsoting.png"
   },
   {
    "id": "godly-bat",
@@ -8156,6 +8156,126 @@
  ],
  "changeLog": [
   {
+   "date": "2026-12-28T22:27:34+00:00",
+   "siteUpdated": "12/28/2026 01:52:43pm EST",
+   "changes": [
+    {
+     "id": "ancient-travelers-axe",
+     "name": "Travelers Axe",
+     "from": 6600,
+     "to": 6500
+    },
+    {
+     "id": "ancient-celestial",
+     "name": "Celestial",
+     "from": 2025,
+     "to": 2000
+    },
+    {
+     "id": "ancient-peppermint-hammer",
+     "name": "Peppermint Hammer",
+     "from": 975,
+     "to": 725
+    },
+    {
+     "id": "ancient-emberbow",
+     "name": "Emberbow",
+     "from": 600,
+     "to": 550
+    },
+    {
+     "id": "ancient-emberscythe",
+     "name": "Emberscythe",
+     "from": 600,
+     "to": 550
+    },
+    {
+     "id": "chroma-chroma-bauble",
+     "name": "Chroma Bauble",
+     "from": 30500,
+     "to": 31500
+    },
+    {
+     "id": "chroma-chroma-constellation",
+     "name": "Chroma Constellation",
+     "from": 27500,
+     "to": 28000
+    },
+    {
+     "id": "chroma-chroma-peppermint-hammer",
+     "name": "Chroma Peppermint Hammer",
+     "from": 6250,
+     "to": 5500
+    },
+    {
+     "id": "chroma-chroma-gingerspray",
+     "name": "Chroma GingerSpray",
+     "from": 6250,
+     "to": 4250
+    },
+    {
+     "id": "chroma-chroma-cookie-gun",
+     "name": "Chroma Cookie Gun",
+     "from": 3000,
+     "to": 2750
+    },
+    {
+     "id": "chroma-chroma-watergun",
+     "name": "Chroma WaterGun",
+     "from": 2150,
+     "to": 2100
+    },
+    {
+     "id": "chroma-chroma-lollipop",
+     "name": "Chroma Lollipop",
+     "from": 2200,
+     "to": 2000
+    },
+    {
+     "id": "chroma-chroma-icing",
+     "name": "Chroma Icing",
+     "from": 1300,
+     "to": 1050
+    },
+    {
+     "id": "chroma-chroma-frosting",
+     "name": "Chroma Frosting",
+     "from": 1300,
+     "to": 1050
+    },
+    {
+     "id": "godly-travelers-gun",
+     "name": "Travelers Gun",
+     "from": 4250,
+     "to": 4200
+    },
+    {
+     "id": "godly-evergun",
+     "name": "Evergun",
+     "from": 3625,
+     "to": 3525
+    },
+    {
+     "id": "godly-evergreen",
+     "name": "Evergreen",
+     "from": 3025,
+     "to": 2925
+    },
+    {
+     "id": "godly-gingerspray",
+     "name": "GingerSpray",
+     "from": 975,
+     "to": 575
+    },
+    {
+     "id": "godly-cookie-gun",
+     "name": "Cookie Gun",
+     "from": 300,
+     "to": 290
+    }
+   ]
+  },
+  {
    "date": "2026-12-26T17:40:09+00:00",
    "siteUpdated": "12/26/2026 03:47:38am EST",
    "changes": [
@@ -10030,162 +10150,6 @@
      "name": "Grave Gun",
      "from": 3,
      "to": 1
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24T22:07:48+00:00",
-   "siteUpdated": "11/24/2026 03:52:37pm EST",
-   "changes": [
-    {
-     "id": "ancient-celestial",
-     "name": "Celestial",
-     "from": 1975,
-     "to": 2075
-    },
-    {
-     "id": "ancient-vampires-axe",
-     "name": "Vampires Axe",
-     "from": 1150,
-     "to": 1075
-    },
-    {
-     "id": "ancient-emberbow",
-     "name": "Emberbow",
-     "from": 625,
-     "to": 525
-    },
-    {
-     "id": "ancient-emberscythe",
-     "name": "Emberscythe",
-     "from": 625,
-     "to": 525
-    },
-    {
-     "id": "ancient-harvester",
-     "name": "Harvester",
-     "from": 305,
-     "to": 315
-    },
-    {
-     "id": "ancient-icepiercer",
-     "name": "Icepiercer",
-     "from": 215,
-     "to": 225
-    },
-    {
-     "id": "chroma-chroma-evergun",
-     "name": "Chroma Evergun",
-     "from": 52000,
-     "to": 54000
-    },
-    {
-     "id": "chroma-chroma-evergreen",
-     "name": "Chroma Evergreen",
-     "from": 41000,
-     "to": 43000
-    },
-    {
-     "id": "chroma-chroma-bauble",
-     "name": "Chroma Bauble",
-     "from": 29000,
-     "to": 31000
-    },
-    {
-     "id": "chroma-chroma-vampires-gun",
-     "name": "Chroma Vampires Gun",
-     "from": 25000,
-     "to": 23000
-    },
-    {
-     "id": "chroma-chroma-emberscythe",
-     "name": "Chroma Emberscythe",
-     "from": 6000,
-     "to": 5250
-    },
-    {
-     "id": "chroma-chroma-emberbow",
-     "name": "Chroma Emberbow",
-     "from": 5250,
-     "to": 4750
-    },
-    {
-     "id": "chroma-chroma-embersickle",
-     "name": "Chroma Embersickle",
-     "from": 1850,
-     "to": 1550
-    },
-    {
-     "id": "chroma-chroma-icecream",
-     "name": "Chroma Icecream",
-     "from": 1500,
-     "to": 1450
-    },
-    {
-     "id": "chroma-chroma-sands",
-     "name": "Chroma Sands",
-     "from": 800,
-     "to": 850
-    },
-    {
-     "id": "chroma-chroma-beachy",
-     "name": "Chroma Beachy",
-     "from": 750,
-     "to": 800
-    },
-    {
-     "id": "godly-evergun",
-     "name": "Evergun",
-     "from": 3525,
-     "to": 3625
-    },
-    {
-     "id": "godly-evergreen",
-     "name": "Evergreen",
-     "from": 2800,
-     "to": 2925
-    },
-    {
-     "id": "godly-alienbeam",
-     "name": "Alienbeam",
-     "from": 1875,
-     "to": 1900
-    },
-    {
-     "id": "godly-raygun",
-     "name": "Raygun",
-     "from": 1850,
-     "to": 1875
-    },
-    {
-     "id": "godly-vampires-gun",
-     "name": "Vampires Gun",
-     "from": 1875,
-     "to": 1825
-    },
-    {
-     "id": "godly-bauble",
-     "name": "Bauble",
-     "from": 775,
-     "to": 825
-    },
-    {
-     "id": "godly-bat",
-     "name": "Bat",
-     "from": 155,
-     "to": 160
-    },
-    {
-     "id": "godly-embersickle",
-     "name": "Embersickle",
-     "from": 140,
-     "to": 125
-    },
-    {
-     "id": "godly-candy",
-     "name": "Candy",
-     "from": 95,
-     "to": 100
     }
    ]
   }
