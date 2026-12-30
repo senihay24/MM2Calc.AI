@@ -2,9 +2,9 @@
  "source": "MM2Values.com",
  "sourceUrl": "https://mm2values.com/",
  "siteUpdated": "12/28/2026 01:52:43pm EST",
- "lastFullSync": "2026-12-29T23:36:46+00:00",
- "lastChecked": "2026-12-30T06:22:26+00:00",
- "itemCount": 581,
+ "lastFullSync": "2026-12-30T23:37:55+00:00",
+ "lastChecked": "2026-12-30T23:37:55+00:00",
+ "itemCount": 600,
  "categories": [
   "Ancient",
   "Unique",
@@ -4598,6 +4598,34 @@
    "image": "data/img/img-cupid-2026.png"
   },
   {
+   "id": "legend-gifts-gun",
+   "name": "Gifts Gun",
+   "category": "Legendary",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "legend-gifts-knife",
+   "name": "Gifts Knife",
+   "category": "Legendary",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
    "id": "rare-cane-knife",
    "name": "Cane Knife",
    "category": "Rare",
@@ -5170,6 +5198,62 @@
    "stability": "Stable",
    "sourceImage": "https://mm2values.com/img/Darkgun_Gun_2023.png",
    "image": "data/img/img-darkgun-gun-2023.png"
+  },
+  {
+   "id": "rare-candy-gun",
+   "name": "Candy Gun",
+   "category": "Rare",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "rare-candy-knife",
+   "name": "Candy Knife",
+   "category": "Rare",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "rare-frost-rune-gun",
+   "name": "Frost Rune Gun",
+   "category": "Rare",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "rare-frost-rune-knife",
+   "name": "Frost Rune Knife",
+   "category": "Rare",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
   },
   {
    "id": "uncommon-bones-gun",
@@ -5916,6 +6000,90 @@
   {
    "id": "uncommon-glow",
    "name": "Glow",
+   "category": "Uncommon",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "uncommon-cookies-gun",
+   "name": "Cookies Gun",
+   "category": "Uncommon",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "uncommon-cookies-knife",
+   "name": "Cookies Knife",
+   "category": "Uncommon",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "uncommon-presents",
+   "name": "Presents",
+   "category": "Uncommon",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "uncommon-wrapping-gun",
+   "name": "Wrapping Gun",
+   "category": "Uncommon",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "uncommon-wrapping-knife",
+   "name": "Wrapping Knife",
+   "category": "Uncommon",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "uncommon-sweater",
+   "name": "Sweater",
    "category": "Uncommon",
    "tier": "TIER 1",
    "value": 0,
@@ -7160,6 +7328,104 @@
    "image": "data/img/img-haunted2018up.png"
   },
   {
+   "id": "common-snow-whisp-knife",
+   "name": "Snow Whisp Knife",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "common-snow-whisp-gun",
+   "name": "Snow Whisp Gun",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "common-candy-swirl",
+   "name": "Candy Swirl",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "common-mints",
+   "name": "Mints",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "common-plushies",
+   "name": "Plushies",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "common-wreath-gun",
+   "name": "Wreath Gun",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
+   "id": "common-wreath-knife",
+   "name": "Wreath Knife",
+   "category": "Common",
+   "tier": "TIER 1",
+   "value": 0,
+   "valueText": "0",
+   "range": "N/A",
+   "demand": 0,
+   "rarity": null,
+   "stability": "N/A",
+   "sourceImage": "https://mm2values.com/img/coming.png",
+   "image": "data/img/img-coming.png"
+  },
+  {
    "id": "vintage-ghost",
    "name": "Ghost",
    "category": "Vintage",
@@ -8155,6 +8421,145 @@
   }
  ],
  "changeLog": [
+  {
+   "date": "2026-12-30T23:37:55+00:00",
+   "siteUpdated": "12/28/2026 01:52:43pm EST",
+   "changes": [
+    {
+     "id": "legend-gifts-gun",
+     "name": "Gifts Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "legend-gifts-knife",
+     "name": "Gifts Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "rare-candy-gun",
+     "name": "Candy Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "rare-candy-knife",
+     "name": "Candy Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "rare-frost-rune-gun",
+     "name": "Frost Rune Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "rare-frost-rune-knife",
+     "name": "Frost Rune Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "uncommon-cookies-gun",
+     "name": "Cookies Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "uncommon-cookies-knife",
+     "name": "Cookies Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "uncommon-presents",
+     "name": "Presents",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "uncommon-wrapping-gun",
+     "name": "Wrapping Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "uncommon-wrapping-knife",
+     "name": "Wrapping Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "uncommon-sweater",
+     "name": "Sweater",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-snow-whisp-knife",
+     "name": "Snow Whisp Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-snow-whisp-gun",
+     "name": "Snow Whisp Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-candy-swirl",
+     "name": "Candy Swirl",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-mints",
+     "name": "Mints",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-plushies",
+     "name": "Plushies",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-wreath-gun",
+     "name": "Wreath Gun",
+     "from": null,
+     "to": 0,
+     "new": true
+    },
+    {
+     "id": "common-wreath-knife",
+     "name": "Wreath Knife",
+     "from": null,
+     "to": 0,
+     "new": true
+    }
+   ]
+  },
   {
    "date": "2026-12-28T22:27:34+00:00",
    "siteUpdated": "12/28/2026 01:52:43pm EST",
@@ -9886,270 +10291,6 @@
      "name": "Candy",
      "from": 105,
      "to": 115
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27T19:08:46+00:00",
-   "siteUpdated": "11/27/2026 01:03:18pm EST",
-   "changes": [
-    {
-     "id": "ancient-celestial",
-     "name": "Celestial",
-     "from": 2075,
-     "to": 2150
-    },
-    {
-     "id": "ancient-vampires-axe",
-     "name": "Vampires Axe",
-     "from": 1075,
-     "to": 1025
-    },
-    {
-     "id": "ancient-emberbow",
-     "name": "Emberbow",
-     "from": 525,
-     "to": 500
-    },
-    {
-     "id": "ancient-emberscythe",
-     "name": "Emberscythe",
-     "from": 525,
-     "to": 500
-    },
-    {
-     "id": "ancient-harvester",
-     "name": "Harvester",
-     "from": 315,
-     "to": 325
-    },
-    {
-     "id": "ancient-icepiercer",
-     "name": "Icepiercer",
-     "from": 225,
-     "to": 235
-    },
-    {
-     "id": "chroma-chroma-evergun",
-     "name": "Chroma Evergun",
-     "from": 54000,
-     "to": 56000
-    },
-    {
-     "id": "chroma-chroma-evergreen",
-     "name": "Chroma Evergreen",
-     "from": 43000,
-     "to": 45000
-    },
-    {
-     "id": "chroma-chroma-bauble",
-     "name": "Chroma Bauble",
-     "from": 31000,
-     "to": 32000
-    },
-    {
-     "id": "chroma-chroma-constellation",
-     "name": "Chroma Constellation",
-     "from": 26000,
-     "to": 27750
-    },
-    {
-     "id": "chroma-chroma-vampires-gun",
-     "name": "Chroma Vampires Gun",
-     "from": 23000,
-     "to": 22000
-    },
-    {
-     "id": "chroma-chroma-alienbeam",
-     "name": "Chroma Alienbeam",
-     "from": 18500,
-     "to": 18750
-    },
-    {
-     "id": "chroma-chroma-emberbow",
-     "name": "Chroma Emberbow",
-     "from": 4750,
-     "to": 5000
-    },
-    {
-     "id": "chroma-chroma-mortal",
-     "name": "Chroma Mortal",
-     "from": 1600,
-     "to": 1500
-    },
-    {
-     "id": "chroma-chroma-immortal",
-     "name": "Chroma Immortal",
-     "from": 1600,
-     "to": 1500
-    },
-    {
-     "id": "godly-travelers-gun",
-     "name": "Travelers Gun",
-     "from": 4300,
-     "to": 4200
-    },
-    {
-     "id": "godly-evergun",
-     "name": "Evergun",
-     "from": 3625,
-     "to": 3725
-    },
-    {
-     "id": "godly-evergreen",
-     "name": "Evergreen",
-     "from": 2925,
-     "to": 3050
-    },
-    {
-     "id": "godly-constellation",
-     "name": "Constellation",
-     "from": 2475,
-     "to": 2550
-    },
-    {
-     "id": "godly-alienbeam",
-     "name": "Alienbeam",
-     "from": 1900,
-     "to": 1875
-    },
-    {
-     "id": "godly-vampires-gun",
-     "name": "Vampires Gun",
-     "from": 1825,
-     "to": 1775
-    },
-    {
-     "id": "godly-bauble",
-     "name": "Bauble",
-     "from": 825,
-     "to": 900
-    },
-    {
-     "id": "godly-xenoknife",
-     "name": "Xenoknife",
-     "from": 385,
-     "to": 400
-    },
-    {
-     "id": "godly-xenoshot",
-     "name": "Xenoshot",
-     "from": 390,
-     "to": 400
-    },
-    {
-     "id": "godly-blizzard",
-     "name": "Blizzard",
-     "from": 250,
-     "to": 265
-    },
-    {
-     "id": "godly-snowstorm",
-     "name": "Snowstorm",
-     "from": 250,
-     "to": 265
-    },
-    {
-     "id": "godly-bat",
-     "name": "Bat",
-     "from": 160,
-     "to": 165
-    },
-    {
-     "id": "godly-embersickle",
-     "name": "Embersickle",
-     "from": 125,
-     "to": 120
-    },
-    {
-     "id": "godly-mortal",
-     "name": "Mortal",
-     "from": 120,
-     "to": 115
-    },
-    {
-     "id": "godly-immortal",
-     "name": "Immortal",
-     "from": 120,
-     "to": 115
-    },
-    {
-     "id": "godly-candy",
-     "name": "Candy",
-     "from": 100,
-     "to": 105
-    },
-    {
-     "id": "godly-plasmabeam",
-     "name": "Plasmabeam",
-     "from": 20,
-     "to": 18
-    },
-    {
-     "id": "godly-plasmablade",
-     "name": "Plasmablade",
-     "from": 17,
-     "to": 15
-    },
-    {
-     "id": "godly-eternal-iii",
-     "name": "Eternal III",
-     "from": 10,
-     "to": 8
-    },
-    {
-     "id": "godly-eternal-iv",
-     "name": "Eternal IV",
-     "from": 10,
-     "to": 8
-    },
-    {
-     "id": "godly-eternal-ii",
-     "name": "Eternal II",
-     "from": 8,
-     "to": 7
-    },
-    {
-     "id": "godly-eternal",
-     "name": "Eternal",
-     "from": 10,
-     "to": 7
-    },
-    {
-     "id": "legend-red-fire",
-     "name": "Red Fire",
-     "from": 2,
-     "to": 1
-    },
-    {
-     "id": "uncommon-gingerbread-knife",
-     "name": "Gingerbread Knife",
-     "from": 90,
-     "to": 85
-    },
-    {
-     "id": "common-gifts-knife",
-     "name": "Gifts Knife",
-     "from": 100,
-     "to": 95
-    },
-    {
-     "id": "common-pine-knife",
-     "name": "Pine Knife",
-     "from": 90,
-     "to": 85
-    },
-    {
-     "id": "common-elf-gun-2",
-     "name": "Elf (Gun)",
-     "from": 3,
-     "to": 1
-    },
-    {
-     "id": "common-grave-gun",
-     "name": "Grave Gun",
-     "from": 3,
-     "to": 1
     }
    ]
   }
